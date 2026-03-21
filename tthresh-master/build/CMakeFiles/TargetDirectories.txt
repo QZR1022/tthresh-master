@@ -1,0 +1,3 @@
+D:/360Downloads/tthresh-master/tthresh-master/build/CMakeFiles/tthresh.dir
+D:/360Downloads/tthresh-master/tthresh-master/build/CMakeFiles/edit_cache.dir
+D:/360Downloads/tthresh-master/tthresh-master/build/CMakeFiles/rebuild_cache.dir
