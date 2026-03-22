@@ -2,3 +2,7 @@
 *.tthresh
 *.zip
 build/
+*.raw
+*.zip
+*.tthresh
+build/
