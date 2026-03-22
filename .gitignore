@@ -6,3 +6,7 @@ build/
 *.zip
 *.tthresh
 build/
+build/
+*.raw
+*.tthresh
+*.zip
